@@ -39,4 +39,4 @@ Thumbs.db
 
 # ---- Irrelevant artifacts ----
 *.png
-*/.DS_Store
+.DS_Store
