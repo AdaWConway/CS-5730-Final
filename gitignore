@@ -1,0 +1,41 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+otoc-venv/
+.venv/
+env/
+ENV/
+
+# ---- Generated experiment artifacts ----
+# Pickled grids dumped by experiment_*.py / *_directions.py and reloaded by the
+# *_display.py scripts. These are regenerable; uncomment to keep specific ones tracked.
+data.pickle
+*.pickle
+output_file
+output_file_*
+
+# Packaged snapshots of the code/results
+*.tar.gz
+*.zip
+
+# ---- Claude Code ----
+CLAUDE.md
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---- Irrelevant artifacts ----
+*.png
